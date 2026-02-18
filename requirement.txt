@@ -1,0 +1,9 @@
+# Requirements for Telco Customer Churn ML Project
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+imbalanced-learn
